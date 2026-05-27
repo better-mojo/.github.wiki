@@ -4,6 +4,12 @@
 
 ## Projects
 
+### redis
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ac6d46cd-5085-4f5b-a1cd-c4cca71b237e" />
+
+
+
 ### logger
 
 <img width="400" height="65" alt="image" src="https://github.com/user-attachments/assets/4dddd12b-bcc5-456f-8a03-9a88ced56582" />
